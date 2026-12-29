@@ -226,7 +226,7 @@ class Indexed_Fragment(Fragment_Annotator, Fragment_Updater, Fragment_Writer, Fr
     An Indexed_Fragment is a Fragment with chunk location index. You need chunk
     location index to efficiently find annotations and bp positions.
 
-    Invariant: Fragment#prepare method always return an Indexed_Fragment with
+    Invariant: Fragment#prepare method always returns an Indexed_Fragment with
     location index.
     """
 

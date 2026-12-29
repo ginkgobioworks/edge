@@ -394,7 +394,7 @@ def get_verification_primers(genome, region, primer3_opts):
             check_junction_lu + check_junction_ld,
             min(len(front), check_junction_ld) + len(cassette),
         )
-        # remove primers that works on un-modified genome for creating a PCR product
+        # remove primers that work on un-modified genome for creating a PCR product
         region.verification_front = remove_working_primers(
             genome,
             design_primers_from_template(
@@ -431,7 +431,7 @@ def get_verification_primers(genome, region, primer3_opts):
             check_junction_ru + check_junction_rd,
             min(len(back), check_junction_rd) + len(cassette),
         )
-        # remove primers that works on un-modified genome for creating a PCR product
+        # remove primers that work on un-modified genome for creating a PCR product
         region.verification_back = remove_working_primers(
             genome,
             design_primers_from_template(
@@ -740,7 +740,7 @@ def annotate_integration(
             before["cassette"].lower() not in specified_cassette
             and before["cassette"].lower() not in reversed_specified_cassette
         ):
-            # opps, annotations no longer match, ignore them for now
+            # oops, annotations no longer match, ignore them for now
             annotations_to_use = []
         else:
             annotations_to_use = specified_annotations
@@ -797,7 +797,7 @@ def recombine(
     annotations=None,
 ):
 
-    # lock root genome to prevent other genomes of touching same fragment or chunk
+    # lock root genome to prevent other genomes from touching same fragment or chunk
     genome.lock()
 
     x = recombine_sequence(

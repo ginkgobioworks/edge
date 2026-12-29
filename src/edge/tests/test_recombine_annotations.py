@@ -243,7 +243,7 @@ class GenomeRecombinationAnnotationsTest(TestCase):
     def test_preserves_annotations_on_homology_arm_fwd_when_inserting_sequence(self):
         cassette = "".join([self.front_bs, "aaa", self.back_bs])
 
-        # add annotaiton on upstream arm
+        # add annotation on upstream arm
         self.fragment.annotate(
             len(self.upstream) + 2,
             len(self.upstream) + len(self.front_bs),
@@ -272,7 +272,7 @@ class GenomeRecombinationAnnotationsTest(TestCase):
     def test_preserves_annotations_on_homology_arm_fwd_when_doing_ko(self):
         cassette = "".join([self.front_bs, self.back_bs])
 
-        # add annotaiton on upstream arm
+        # add annotation on upstream arm
         self.fragment.annotate(
             len(self.upstream) + 2,
             len(self.upstream) + len(self.front_bs),
@@ -298,7 +298,7 @@ class GenomeRecombinationAnnotationsTest(TestCase):
     def test_preserves_annotations_on_homology_arm_rev(self):
         cassette = "".join([self.front_bs, self.back_bs])
 
-        # add annotaiton on reverse strand of downstream arm
+        # add annotation on reverse strand of downstream arm
         self.fragment.annotate(
             len(self.upstream) + len(self.front_bs) + len(self.middle) + 1,
             len(self.upstream)

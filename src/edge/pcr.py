@@ -113,8 +113,8 @@ def pcr_from_genome(
 ):
     """
     PCR on genome, using two primer sequences. Returns tuple of PCR product
-    sequence, primer a blast results, and primer b blast results. Produuct
-    sequence may be None if primers do not bind unique or in a way that can
+    sequence, primer a blast results, and primer b blast results. Product
+    sequence may be None if primers do not bind uniquely or in a way that can
     result in a PCR product.
 
     A PCR can create a product if each primer uniquely binds to the genome,

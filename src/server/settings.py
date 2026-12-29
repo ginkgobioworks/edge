@@ -38,7 +38,7 @@ CELERY_SEND_TASK_SENT_EVENT = True
 if TESTING:
     CELERY_ALWAYS_EAGER = True  # skip the daemon
 
-# Tempalte loaders
+# Template loaders
 TEMPLATES = [
     {
         "BACKEND": "django.template.backends.django.DjangoTemplates",
@@ -145,7 +145,7 @@ STATICFILES_FINDERS = (
     "django.contrib.staticfiles.finders.FileSystemFinder",
     "django.contrib.staticfiles.finders.AppDirectoriesFinder",
     # XXX We do not automatically use django-assets finder here, as it is buggy.
-    # Instead, we use staticfiles for everything, and manually manage compilation of webassests
+    # Instead, we use staticfiles for everything, and manually manage compilation of webassets
     # via `setup.py build_assets`, or the `manage.py assets build`
 )
 

@@ -73,7 +73,7 @@ class GenomeRecombinationTest(TestCase):
         return Genome.objects.get(pk=g.id)
 
     def build_genome_and_ancestors(self, names):
-        # build a genome of name in names with each as its subsquent genome's parent
+        # build a genome of name in names with each as its subsequent genome's parent
         g_parent = Genome(name=names[0])
         g_parent.save()
         g_child = g_parent
