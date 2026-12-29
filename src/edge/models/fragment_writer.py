@@ -115,7 +115,7 @@ class Fragment_Writer(object):
         )
         index_to_update = [row[0] for row in candidates]
 
-        # splitted chunk should be "created" by the fragment that created the
+        # split chunk should be "created" by the fragment that created the
         # original chunk
         if chunk.is_sequence_based:
             chunk_sequence = chunk.get_sequence()
@@ -133,7 +133,7 @@ class Fragment_Writer(object):
 
         # move all edges from original chunk to second chunk
         Edge.objects.filter(from_chunk=chunk).update(from_chunk=split2)
-        # verify chunk edges been updated
+        # verify chunk edges have been updated
         assert chunk.out_edges.count() == 0
 
         # add edge from chunk to split2
@@ -143,7 +143,7 @@ class Fragment_Writer(object):
         )
 
         # add location for new chunk - note that the following code has to
-        # update the location index for each of the fragment that uses the
+        # update the location index for each of the fragments that uses the
         # chunk. there may be a lot of fragments, potentially a big scalability
         # problem.
         entries = []

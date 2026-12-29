@@ -682,7 +682,7 @@ class GenomeOperationViewBase(ViewBase):
             with transaction.atomic():
                 op = op_class.get_operation(**args)
 
-                # find another a child genome with same operation
+                # find another child genome with same operation
                 for existing_child in genome.children.all():
                     if (
                         existing_child.operation_set.count() == 1

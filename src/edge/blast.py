@@ -127,7 +127,7 @@ def blast(dbname, blast_program, query, word_size=EDGE_BLAST_DEFAULT_WORD_SIZE):
                         # and sbjct_end to determine which strand the hit is on.
                         # Caller should just handle when sbjct_start/end is greater
                         # than fragment length. alternatively, we can store strand
-                        # explicit, but that also creates complexity when using
+                        # explicitly, but that also creates complexity when using
                         # sbjct_start/end coordinates.
 
                     f = Blast_Result(

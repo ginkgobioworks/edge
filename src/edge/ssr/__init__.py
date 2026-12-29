@@ -1,7 +1,7 @@
 from Bio.Seq import Seq
 
 
-# sites separated by more than these number of bps will not be considered as
+# sites separated by more than this number of bps will not be considered as
 # part of the same combination
 SITE_SEPARATION_MAX = 50000
 
@@ -16,7 +16,7 @@ def lower_no_whitespace(s):
 
 def find_indices(big, small):
     """
-    Returns 0 based indices of all occurances of small in big.
+    Returns 0 based indices of all occurrences of small in big.
     """
 
     res = []
@@ -347,7 +347,7 @@ class IntegrationEvent(Event):
         return len(integrated) - bps_to_replace
 
     def annotate(self, new_fragment, annotations):
-        # For each annotation, check positions of coordinates relatice to mod start/end
+        # For each annotation, check positions of coordinates relative to mod start/end
         for annotation in annotations:
             # Get start and end from insert indexing
             try:
@@ -552,7 +552,7 @@ class RMCEEvent(Event):
         return (genomic_locations[0].start_0based + 1, bps_to_replace, len(integrated))
 
     def annotate(self, new_fragment, annotations):
-        # For each annotation, check positions of coordinates relatice to mod start/end
+        # For each annotation, check positions of coordinates relative to mod start/end
         for annotation in annotations:
             # Get start and end from insert indexing
             try:

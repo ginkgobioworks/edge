@@ -51,7 +51,7 @@ To run a shell inside the Edge container:
 * Alternatively, you can use the ``Makefile``:
 
 The ``Makefile`` holds all the commands necessary for managing the server and database, both in
-usage and development. Run ``make`` without arguments to see a list of commmands.
+usage and development. Run ``make`` without arguments to see a list of commands.
 
 Any of these ``make`` targets can be run directly from a shell inside a container:
 
@@ -97,7 +97,7 @@ On your own machine, Construct your virtual environment and pip-install dependen
 ``requirements.txt``).
 
 To start a server, first update ``src/server/settings.py`` to use either sqlite or MySQL. For MySQL,
-create the appropriate databse. Then,
+create the appropriate database. Then,
 
 ::
 
@@ -146,7 +146,7 @@ Deploying to production
 
 Do *not* use the Dockerfile as-is for production, or the ``make run`` task. Django's ``runserver``
 command is not meant to run a production server. Instead, you'll need to spin up a production WSGI
-server and run the Django projct with that, with your own settings. In this situation, it's better
+server and run the Django project with that, with your own settings. In this situation, it's better
 to simply install the ``edge-genome`` python package on your deployed system and add it to your
 deployment Django server's ``installed_apps`` setting. The package is designed so that, when built,
 it already contains all of the javascript assets compiled in their final state.
@@ -169,7 +169,7 @@ Static files
 
 Note that edge uses webassets_ for compilation of static assets. These assets are not automatically
 compiled (because the integration of that with Django is flaky). Instead, compile assets after
-cahnging them with ``make build_assets``. To constantly recompile them, see ``make watch``.
+changing them with ``make build_assets``. To constantly recompile them, see ``make watch``.
 
 Static dependencies are managed with Bower_. (Eventually to be replaced with npm_/webpack_).
 Dependencies are downloaded before the python package is built so Python package consumers already

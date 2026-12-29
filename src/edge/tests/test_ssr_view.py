@@ -146,7 +146,7 @@ class SSRViewTest(TestCase):
 
     def test_annotation_validation_with_overhang(self):
         """
-        We should rejecet donors with overhangs and annotations
+        We should reject donors with overhangs and annotations
         """
         parent_genome = Genome(name="foo")
         parent_genome.save()
